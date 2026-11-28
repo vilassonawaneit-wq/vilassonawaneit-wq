@@ -1,11 +1,13 @@
 
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:17365d,100:2563eb&height=240&section=header&text=VILAS%20SONAWANE&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=SailPoint%20ISC%20%7C%20IdentityNow%20%7C%20IAM%20%26%20IGA&descAlignY=57&descSize=18" width="100%" alt="Vilas Sonawane Professional Banner" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=17365D&height=180&section=header&text=VILAS%20SONAWANE&fontSize=45&fontColor=FFFFFF&fontAlignY=40&desc=SailPoint%20ISC%20%7C%20IdentityNow%20%7C%20IAM%20%26%20IGA&descSize=18&descAlignY=70" width="100%" alt="Professional Banner"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=38BDF8&center=true&vCenter=true&width=900&lines=SailPoint+ISC+%2F+IdentityNow;Identity+and+Access+Management;Identity+Governance+and+Administration;Joiner-Mover-Leaver+Automation;Application+Onboarding+%7C+Access+Governance;REST+APIs+%7C+Transforms+%7C+Workflows" alt="Animated Introduction" />
 
 <br/>
+
 
 ![SailPoint ISC](https://img.shields.io/badge/SailPoint-ISC-17365D?style=for-the-badge)
 ![IdentityNow](https://img.shields.io/badge/SailPoint-IdentityNow-2563EB?style=for-the-badge)
