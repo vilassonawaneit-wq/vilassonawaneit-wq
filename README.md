@@ -1,20 +1,12 @@
-
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=17365D&height=180&section=header&text=VILAS%20SONAWANE&fontSize=45&fontColor=FFFFFF&fontAlignY=40&desc=SailPoint%20ISC%20%7C%20IdentityNow%20%7C%20IAM%20%26%20IGA&descSize=18&descAlignY=70" width="100%" alt="Professional Banner"/>
+<img src="./banner.png" width="100%" alt="Vilas Sonawane | SailPoint ISC and IdentityNow" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=38BDF8&center=true&vCenter=true&width=900&lines=SailPoint+ISC+%2F+IdentityNow;Identity+and+Access+Management;Identity+Governance+and+Administration;Joiner-Mover-Leaver+Automation;Application+Onboarding+%7C+Access+Governance;REST+APIs+%7C+Transforms+%7C+Workflows" alt="Animated Introduction" />
+<p><b>Identity Lifecycle • Application Onboarding • Access Governance • REST APIs</b></p>
 
 <br/>
 
 
-![SailPoint ISC](https://img.shields.io/badge/SailPoint-ISC-17365D?style=for-the-badge)
-![IdentityNow](https://img.shields.io/badge/SailPoint-IdentityNow-2563EB?style=for-the-badge)
-![IAM](https://img.shields.io/badge/IAM-Identity%20Security-0F172A?style=for-the-badge)
-![IGA](https://img.shields.io/badge/IGA-Access%20Governance-7C3AED?style=for-the-badge)
-![RBAC](https://img.shields.io/badge/RBAC-Least%20Privilege-059669?style=for-the-badge)
-![REST API](https://img.shields.io/badge/REST-API-F59E0B?style=for-the-badge)
 
 </div>
 
@@ -43,19 +35,10 @@ This GitHub portfolio showcases independent demonstration projects, technical do
 
 ## 🛠️ Technologies & Tools
 
-<div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,python,powershell,mysql,git,github,postman,vscode,azure,linux,windows&perline=6" alt="Technical Skills and Tools" />
-
-</div>
 
 ### Identity Governance and Administration
 
-![ISC](https://img.shields.io/badge/SailPoint-ISC-17365D?style=flat-square)
-![IdentityNow](https://img.shields.io/badge/SailPoint-IdentityNow-2563EB?style=flat-square)
-![IdentityIQ](https://img.shields.io/badge/SailPoint-IdentityIQ-475569?style=flat-square)
-![IAM](https://img.shields.io/badge/IAM-Security-0F172A?style=flat-square)
-![IGA](https://img.shields.io/badge/IGA-Governance-7C3AED?style=flat-square)
 
 | Technical Area | Skills and Portfolio Topics |
 |---|---|
@@ -449,39 +432,9 @@ flowchart TD
 
 ---
 
-## 📊 GitHub Activity
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=vilassonawaneit-wq&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Statistics" />
-
-<img src="https://streak-stats.demolab.com?user=vilassonawaneit-wq&theme=tokyonight&hide_border=true" height="165" alt="GitHub Contribution Streak" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vilassonawaneit-wq&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Repository Languages" />
-
-</div>
-
-> GitHub statistics are provided by third-party services and may occasionally be unavailable.
-
----
-
 ## 📫 Connect With Me
 
-<div align="center">
-
-<a href="https://www.linkedin.com/in/vilas-sonawane-2405v">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-
-<a href="mailto:sonawanev4479@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-</a>
-
-<a href="https://github.com/vilassonawaneit-wq">
-  <img src="https://img.shields.io/badge/GitHub-Portfolio-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</a>
-
-</div>
+[LinkedIn](https://www.linkedin.com/in/vilas-sonawane-2405v) · [Email](mailto:sonawanev4479@gmail.com) · [GitHub](https://github.com/vilassonawaneit-wq)
 
 **Email:** sonawanev4479@gmail.com
 
@@ -503,6 +456,6 @@ They do not represent confidential client implementations or verified production
 
 ⭐ Learning, building, testing and documenting identity security solutions.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,50:17365d,100:0f172a&height=120&section=footer" width="100%" alt="Professional Footer" />
+
 
 </div>
