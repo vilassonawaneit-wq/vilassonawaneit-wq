@@ -1,39 +1,60 @@
-<div align="center"><img src="./banner.png" width="100%" alt="Vilas Sonawane | SailPoint ISC and IdentityNow" /><p><b>Identity Lifecycle • Application Onboarding • Access Governance • REST APIs</b></p>
-</div>👨‍💻 About Me
-I'm Vilas Sonawane, focused on Identity and Access Management (IAM), Identity Governance and Administration (IGA), and SailPoint Identity Security Cloud (ISC) / IdentityNow.
+<div align="center">
+
+<img src="./banner.png" width="100%" alt="Vilas Sonawane | SailPoint ISC and IdentityNow" />
+
+<p><b>Identity Lifecycle • Application Onboarding • Access Governance • REST APIs</b></p>
+
+<br/>
+
+</div>
+
+---
+
+## 👨‍💻 About Me
+
+I'm **Vilas Sonawane**, focused on **Identity and Access Management (IAM)**, **Identity Governance and Administration (IGA)**, and **SailPoint Identity Security Cloud (ISC) / IdentityNow**.
 
 My technical interests include identity lifecycle automation, enterprise application onboarding, access governance, access certification, provisioning, deprovisioning and IAM production support.
 
 This GitHub portfolio showcases independent demonstration projects, technical documentation, sample configurations, automation scripts and reproducible test scenarios.
-Area	Focus
-🎯 Primary Focus	SailPoint ISC / IdentityNow
-🔐 Identity Security	IAM, IGA, RBAC and Least Privilege
-🔄 Identity Lifecycle	Joiner-Mover-Leaver Automation
-🧩 Integrations	Workday, Active Directory, Entra ID and ServiceNow concepts
-⚙️ Automation	REST APIs, JSON Transforms and Workflows
-📊 Governance	Access Certifications and SoD Policies
-🛠️ Technical Support	Troubleshooting and Health Monitoring
-📂 Portfolio	Independent IAM and IGA Demonstration Projects
 
+| Area | Focus |
+|---|---|
+| 🎯 Primary Focus | SailPoint ISC / IdentityNow |
+| 🔐 Identity Security | IAM, IGA, RBAC and Least Privilege |
+| 🔄 Identity Lifecycle | Joiner-Mover-Leaver Automation |
+| 🧩 Integrations | Workday, Active Directory, Entra ID and ServiceNow concepts |
+| ⚙️ Automation | REST APIs, JSON Transforms and Workflows |
+| 📊 Governance | Access Certifications and SoD Policies |
+| 🛠️ Technical Support | Troubleshooting and Health Monitoring |
+| 📂 Portfolio | Independent IAM and IGA Demonstration Projects |
 
-🛠️ Technologies & Tools
-Identity Governance and Administration
-Technical Area	Skills and Portfolio Topics
-IAM Platform	SailPoint ISC / IdentityNow
-Identity Lifecycle	Identity Profiles, Lifecycle States, JML Automation
-Access Management	Access Profiles, Roles, RBAC, Access Requests
-Access Governance	Certifications, SoD Policies, Least Privilege
-Application Onboarding	JDBC, Delimited File, SCIM, Web Services
-Enterprise Integrations	Workday, Active Directory, Microsoft Entra ID, ServiceNow
-Customization	JSON Transforms, Cloud Rules, Connector Rules, Workflows
-APIs and Tools	REST APIs, Postman, SailPoint CLI, SP-Config, Git
-Connectivity	Virtual Appliance (VA), IQService
-Programming and Data	Java, BeanShell, Python, PowerShell, SQL, JSON
-Monitoring and Support	Aggregation, Correlation, Provisioning, Troubleshooting
+---
 
+## 🛠️ Technologies & Tools
 
-🏗️ Identity Governance Architecture
+### Identity Governance and Administration
+
+| Technical Area | Skills and Portfolio Topics |
+|---|---|
+| IAM Platform | SailPoint ISC / IdentityNow |
+| Identity Lifecycle | Identity Profiles, Lifecycle States, JML Automation |
+| Access Management | Access Profiles, Roles, RBAC, Access Requests |
+| Access Governance | Certifications, SoD Policies, Least Privilege |
+| Application Onboarding | JDBC, Delimited File, SCIM, Web Services |
+| Enterprise Integrations | Workday, Active Directory, Microsoft Entra ID, ServiceNow |
+| Customization | JSON Transforms, Cloud Rules, Connector Rules, Workflows |
+| APIs and Tools | REST APIs, Postman, SailPoint CLI, SP-Config, Git |
+| Connectivity | Virtual Appliance (VA), IQService |
+| Programming and Data | Java, BeanShell, Python, PowerShell, SQL, JSON |
+| Monitoring and Support | Aggregation, Correlation, Provisioning, Troubleshooting |
+
+---
+
+## 🏗️ Identity Governance Architecture
+
 The following diagram illustrates a conceptual SailPoint ISC identity governance architecture.
+
 ```mermaid
 flowchart TD
 
@@ -75,22 +96,34 @@ flowchart TD
     class HR,VA,AD,ENTRA,SNOW,APP integration;
     class RBAC,CERT,SOD,AUDIT governance;
 ```
-🚀 SailPoint ISC Project Portfolio
-The following projects are independent educational demonstrations using synthetic data and simulated integration scenarios. Repository links will be added as projects are reviewed, tested and published.
-No.	Project	Technical Focus	Status
-01	Workday-Driven Joiner-Mover-Leaver Automation	Identity Lifecycle, JML, Transforms	Planned
-02	Application Onboarding at Scale	Aggregation, Correlation, Connectors	Planned
-03	Role Mining and Access Model Rationalization	RBAC, Roles, Access Profiles	Planned
-04	Access Certification and Compliance Reporting	Certifications, SoD, Audit Reporting	Planned
-05	ServiceNow and SailPoint ISC Integration	REST APIs, Workflows, Ticketing	Planned
-06	Sandbox-to-Production Migration	CLI, SP-Config, Configuration Management	Planned
-07	L2/L3 Support and VA Health Monitoring	Troubleshooting, VA, IQService	Planned
 
+---
+
+## 🚀 SailPoint ISC Project Portfolio
+
+The following projects are independent educational demonstrations using synthetic data and simulated integration scenarios. Repository links will be added as projects are reviewed, tested and published.
+
+| No. | Project | Technical Focus | Status |
+|:-:|---|---|:-:|
+| 01 | Workday-Driven Joiner-Mover-Leaver Automation | Identity Lifecycle, JML, Transforms | Planned |
+| 02 | Application Onboarding at Scale | Aggregation, Correlation, Connectors | Planned |
+| 03 | Role Mining and Access Model Rationalization | RBAC, Roles, Access Profiles | Planned |
+| 04 | Access Certification and Compliance Reporting | Certifications, SoD, Audit Reporting | Planned |
+| 05 | ServiceNow and SailPoint ISC Integration | REST APIs, Workflows, Ticketing | Planned |
+| 06 | Sandbox-to-Production Migration | CLI, SP-Config, Configuration Management | Planned |
+| 07 | L2/L3 Support and VA Health Monitoring | Troubleshooting, VA, IQService | Planned |
+
+---
 
 <details>
-<summary><b>01 — Workday-Driven Joiner-Mover-Leaver Automation</b></summary>Project Overview
+<summary><b>01 — Workday-Driven Joiner-Mover-Leaver Automation</b></summary>
+
+### Project Overview
+
 Demonstration of identity lifecycle automation based on SailPoint ISC concepts and synthetic HR data.
-Technical Scope
+
+### Technical Scope
+
 - Workday authoritative source concepts
 - Identity profiles and lifecycle states
 - Account aggregation and identity correlation
@@ -99,7 +132,9 @@ Technical Scope
 - Joiner, Mover and Leaver scenarios
 - Provisioning and deprovisioning
 - Active Directory and Entra ID integration concepts
-Architecture
+
+### Architecture
+
 ```mermaid
 flowchart LR
     A["HR Data"] --> B["Identity Profile"]
@@ -112,13 +147,24 @@ flowchart LR
     F --> I["Update Access"]
     G --> J["Revoke Access"]
 ```
-Technologies: SailPoint ISC, Workday concepts, JSON, Python, REST APIs.
 
-Repository: Publication pending.
-</details><details>
-<summary><b>02 — Application Onboarding at Scale</b></summary>Project Overview
+**Technologies:** SailPoint ISC, Workday concepts, JSON, Python, REST APIs.
+
+**Repository:** Publication pending.
+
+</details>
+
+---
+
+<details>
+<summary><b>02 — Application Onboarding at Scale</b></summary>
+
+### Project Overview
+
 Independent application onboarding demonstration covering source configuration, validation and identity correlation.
-Technical Scope
+
+### Technical Scope
+
 - JDBC connector concepts
 - Delimited File integrations
 - SCIM and Web Services connectors
@@ -128,6 +174,7 @@ Technical Scope
 - Identity correlation
 - Provisioning policies
 - Duplicate account detection
+
 ```mermaid
 flowchart LR
     A["Application Source"] --> B["Schema Validation"]
@@ -136,13 +183,24 @@ flowchart LR
     D --> E["Entitlement Mapping"]
     E --> F["Onboarding Report"]
 ```
-Technologies: SailPoint ISC, JDBC, SCIM, JSON, Python, REST APIs.
 
-Repository: Publication pending.
-</details><details>
-<summary><b>03 — Role Mining and Access Model Rationalization</b></summary>Project Overview
+**Technologies:** SailPoint ISC, JDBC, SCIM, JSON, Python, REST APIs.
+
+**Repository:** Publication pending.
+
+</details>
+
+---
+
+<details>
+<summary><b>03 — Role Mining and Access Model Rationalization</b></summary>
+
+### Project Overview
+
 Demonstration of entitlement analysis, role recommendations and least privilege access management.
-Technical Scope
+
+### Technical Scope
+
 - Role-Based Access Control (RBAC)
 - Birthright roles
 - Business roles
@@ -151,6 +209,7 @@ Technical Scope
 - Role mining
 - Excessive access identification
 - Least privilege recommendations
+
 ```mermaid
 flowchart LR
     A["Identity Data"] --> B["Entitlement Analysis"]
@@ -159,13 +218,24 @@ flowchart LR
     D --> E["Access Profiles"]
     E --> F["Least Privilege Review"]
 ```
-Technologies: SailPoint ISC, RBAC, Python, JSON.
 
-Repository: Publication pending.
-</details><details>
-<summary><b>04 — Access Certification and Compliance Reporting</b></summary>Project Overview
+**Technologies:** SailPoint ISC, RBAC, Python, JSON.
+
+**Repository:** Publication pending.
+
+</details>
+
+---
+
+<details>
+<summary><b>04 — Access Certification and Compliance Reporting</b></summary>
+
+### Project Overview
+
 Independent demonstration of identity governance, access reviews and compliance reporting.
-Technical Scope
+
+### Technical Scope
+
 - Manager certification
 - Source owner certification
 - User access reviews
@@ -174,6 +244,7 @@ Technical Scope
 - Remediation scenarios
 - Compliance reports
 - Audit evidence concepts
+
 ```mermaid
 flowchart LR
     A["Access Snapshot"] --> B["Certification Review"]
@@ -184,13 +255,24 @@ flowchart LR
     D --> G["Audit Report"]
     F --> G
 ```
-Technologies: SailPoint ISC, SoD, RBAC, Python, JSON.
 
-Repository: Publication pending.
-</details><details>
-<summary><b>05 — ServiceNow and SailPoint ISC Integration</b></summary>Project Overview
+**Technologies:** SailPoint ISC, SoD, RBAC, Python, JSON.
+
+**Repository:** Publication pending.
+
+</details>
+
+---
+
+<details>
+<summary><b>05 — ServiceNow and SailPoint ISC Integration</b></summary>
+
+### Project Overview
+
 Simulation of access request processing and ServiceNow ticket creation using identity governance concepts.
-Technical Scope
+
+### Technical Scope
+
 - REST API payload examples
 - Access request workflows
 - Approval routing
@@ -199,6 +281,7 @@ Technical Scope
 - Manual fulfillment scenarios
 - Provisioning status tracking
 - Error handling
+
 ```mermaid
 flowchart LR
     A["Access Request"] --> B["Approval Workflow"]
@@ -208,13 +291,24 @@ flowchart LR
     D --> F["Fulfillment"]
     F --> G["Status Tracking"]
 ```
-Technologies: SailPoint ISC, ServiceNow concepts, REST APIs, JSON, Python.
 
-Repository: Publication pending.
-</details><details>
-<summary><b>06 — Sandbox-to-Production Migration and Release Management</b></summary>Project Overview
+**Technologies:** SailPoint ISC, ServiceNow concepts, REST APIs, JSON, Python.
+
+**Repository:** Publication pending.
+
+</details>
+
+---
+
+<details>
+<summary><b>06 — Sandbox-to-Production Migration and Release Management</b></summary>
+
+### Project Overview
+
 Simulation of configuration comparison, dependency validation and release planning for SailPoint ISC.
-Technical Scope
+
+### Technical Scope
+
 - Configuration export and import concepts
 - SailPoint CLI
 - SP-Config
@@ -224,6 +318,7 @@ Technical Scope
 - Git version control
 - Deployment validation
 - Rollback planning
+
 ```mermaid
 flowchart LR
     A["Sandbox Configuration"] --> B["Export"]
@@ -233,13 +328,24 @@ flowchart LR
     E --> F["Target Validation"]
     F --> G["Release Report"]
 ```
-Technologies: SailPoint ISC, CLI concepts, SP-Config concepts, JSON, Git, Python.
 
-Repository: Publication pending.
-</details><details>
-<summary><b>07 — L2/L3 Production Support and VA Health Monitoring</b></summary>Project Overview
+**Technologies:** SailPoint ISC, CLI concepts, SP-Config concepts, JSON, Git, Python.
+
+**Repository:** Publication pending.
+
+</details>
+
+---
+
+<details>
+<summary><b>07 — L2/L3 Production Support and VA Health Monitoring</b></summary>
+
+### Project Overview
+
 Simulation of IAM monitoring, incident classification and troubleshooting using synthetic operational logs.
-Technical Scope
+
+### Technical Scope
+
 - Virtual Appliance health
 - IQService connectivity
 - Aggregation failures
@@ -249,6 +355,7 @@ Technical Scope
 - Root cause analysis
 - SLA monitoring
 - Troubleshooting runbooks
+
 ```mermaid
 flowchart LR
     A["Simulated Health Events"] --> B["Log Analysis"]
@@ -257,15 +364,25 @@ flowchart LR
     D --> E["Troubleshooting"]
     E --> F["Health Report"]
 ```
-Technologies: SailPoint ISC, VA concepts, IQService concepts, Python, REST APIs.
 
-Repository: Publication pending.
-</details>📚 Additional IAM Projects
-Project	Technical Focus	Status
-Microsoft Entra ID - User Lifecycle Management	JML, Security Groups, PowerShell, Python	In Progress
+**Technologies:** SailPoint ISC, VA concepts, IQService concepts, Python, REST APIs.
 
+**Repository:** Publication pending.
 
-🗺️ SailPoint ISC Technical Roadmap
+</details>
+
+---
+
+## 📚 Additional IAM Projects
+
+| Project | Technical Focus | Status |
+|---|---|---|
+| [Microsoft Entra ID - User Lifecycle Management](https://github.com/vilassonawaneit-wq/iam-user-lifecycle-management) | JML, Security Groups, PowerShell, Python | In Progress |
+
+---
+
+## 🗺️ SailPoint ISC Technical Roadmap
+
 ```mermaid
 flowchart TD
 
@@ -285,7 +402,11 @@ flowchart TD
     classDef roadmap fill:#17365d,stroke:#38bdf8,color:#fff;
     class A,B,C,D,E,F,G,H,I,J,K,L roadmap;
 ```
-🎯 Career Interests
+
+---
+
+## 🎯 Career Interests
+
 - SailPoint ISC Engineer
 - SailPoint IdentityNow Engineer
 - IAM Engineer
@@ -293,22 +414,40 @@ flowchart TD
 - SailPoint Developer
 - Identity Governance Consultant
 - IAM Production Support Engineer
-🎓 Education
-Qualification	Duration
-M.Sc. Computer Science	2020 - 2022
-Bachelor of Computer Applications (BCA)	2017 - 2020
 
+---
 
-📫 Connect With Me
-LinkedIn · Email · GitHub
+## 🎓 Education
 
-Email: sonawanev4479@gmail.com
+| Qualification | Duration |
+|---|---|
+| M.Sc. Computer Science | 2020 - 2022 |
+| Bachelor of Computer Applications (BCA) | 2017 - 2020 |
 
-Location: Maharashtra, India
-🔒 Portfolio Disclaimer
+---
+
+## 📫 Connect With Me
+
+[LinkedIn](https://www.linkedin.com/in/vilas-sonawane-2405v) · [Email](mailto:sonawanev4479@gmail.com) · [GitHub](https://github.com/vilassonawaneit-wq)
+
+**Email:** sonawanev4479@gmail.com
+
+**Location:** Maharashtra, India
+
+---
+
+## 🔒 Portfolio Disclaimer
+
 The SailPoint ISC projects in this portfolio are independent educational demonstrations using synthetic data, sample configurations and simulated integrations.
 
 They do not represent confidential client implementations or verified production deployments. No employer credentials, production data, API tokens or proprietary configurations are included.
-<div align="center">Identity Security | Access Governance | Automation
+
+---
+
+<div align="center">
+
+### Identity Security | Access Governance | Automation
+
 ⭐ Learning, building, testing and documenting identity security solutions.
+
 </div>
